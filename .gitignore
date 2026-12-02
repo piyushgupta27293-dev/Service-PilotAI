@@ -1,0 +1,19 @@
+# Maven build output
+/target/
+
+# Local database files can contain customer and account data
+/data/
+*.mv.db
+*.trace.db
+*.lock.db
+
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+application-local.*
+
+# Logs and editor/OS files
+*.log
+.DS_Store
+Thumbs.db

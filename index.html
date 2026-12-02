@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <title>ServicePilot AI — Home Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ServicePilot home">
+      <span class="brand-mark">SP</span>
+      <span>ServicePilot <b>AI</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav id="navbarMenu">
+      <a href="#home" data-page="home">Home</a>
+      <a href="#services" data-page="services">Services</a>
+      <a href="#booking" data-page="booking">Book a service</a>
+      <a href="#dashboard" data-page="dashboard">Dashboard</a>
+      <a href="#contact" data-page="contact">Contact</a>
+    </nav>
+    <div class="nav-actions" id="navActions"></div>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Trusted home experts</span>
+          <h1>Better service.<br><em>Right when you need it.</em></h1>
+          <p>Book trusted professionals for repairs, cleaning and maintenance—quickly and with complete confidence.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#booking">Book a service <span>→</span></a>
+            <a class="button button-ghost" href="#services">Explore services</a>
+          </div>
+          <div class="trust-row">
+            <div class="avatars"><span>AK</span><span>RM</span><span>SV</span></div>
+            <div><strong>4.9 out of 5</strong><small>1,200+ happy customers</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-card photo-hero">
+            <img class="hero-photo" src="assets/home-service-expert.jpg" alt="Qualified home-service electrician repairing a household electrical panel">
+            <div class="photo-shade"></div>
+            <div class="photo-top-chip"><span class="photo-live-dot"></span> Trusted local professionals</div>
+            <div class="photo-caption">
+              <span class="photo-caption-icon">⚡</span>
+              <div><small>REPAIR · MAINTENANCE · CARE</small><strong>Expert help, right at home.</strong></div>
+            </div>
+            <div class="photo-rating"><strong>4.9 <span>★</span></strong><small>Customer rated</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div><strong>2,500+</strong><span>Services completed</span></div>
+        <div><strong>40+</strong><span>Verified experts</span></div>
+        <div><strong>30 min</strong><span>Average response</span></div>
+        <div><strong>4.9/5</strong><span>Customer rating</span></div>
+      </div>
+      <div class="home-feature-strip">
+        <article><span>01</span><div><strong>Verified professionals</strong><p>Background checked, trained and customer-rated experts.</p></div></article>
+        <article><span>02</span><div><strong>Transparent pricing</strong><p>Clear starting prices with no surprises after the visit.</p></div></article>
+        <article><span>03</span><div><strong>Service support</strong><p>Real-time booking updates and reliable customer assistance.</p></div></article>
+      </div>
+      <div class="home-about">
+        <div class="about-image"><img src="assets/home-service-team.jpg" alt="Home-care professional providing careful cleaning service"><div class="about-image-caption"><span>HOME CARE, MADE SIMPLE</span><strong>Care you can see.<br>Service you can trust.</strong></div><div class="about-badge"><strong>98%</strong><span>jobs completed<br>on the first visit</span></div></div>
+        <div class="about-copy"><span class="eyebrow">Why choose us</span><h2>Home help you can<br>actually rely on.</h2><p>From urgent repairs to planned maintenance, ServicePilot brings dependable professionals to your doorstep.</p><div class="about-checks"><span>✓ Skilled & verified experts</span><span>✓ Flexible time slots</span><span>✓ Booking status tracking</span><span>✓ Friendly support</span></div><a class="button button-primary" href="#booking">Book an expert <span>→</span></a></div>
+      </div>
+      <div class="testimonial-section">
+        <div class="section-heading"><div><span class="eyebrow">Customer stories</span><h2>Loved by homeowners</h2></div><p>People choose us for fast response, neat work and a smooth booking experience.</p></div>
+        <div class="testimonial-grid">
+          <article><div class="stars">★★★★★</div><p>“The electrician arrived on time and fixed the wiring issue in one visit. Booking was incredibly easy.”</p><footer><span>AS</span><div><strong>Ananya Sharma</strong><small>Electrical service</small></div></footer></article>
+          <article><div class="stars">★★★★★</div><p>“I could track every update and the plumber was professional, polite and well prepared.”</p><footer><span>RK</span><div><strong>Rahul Kapoor</strong><small>Plumbing service</small></div></footer></article>
+          <article><div class="stars">★★★★★</div><p>“The cleaning team did an excellent deep clean. The dashboard also made follow-up very simple.”</p><footer><span>MP</span><div><strong>Meera Patel</strong><small>Home cleaning</small></div></footer></article>
+        </div>
+      </div>
+      <div class="home-cta"><div><span class="eyebrow">Ready when you are</span><h2>Fix it today. Feel better tonight.</h2></div><a class="button button-primary" href="#booking">Schedule a service <span>→</span></a></div>
+    </section>
+
+    <section class="page" id="services">
+      <div class="section-heading">
+        <div><span class="eyebrow">Our services</span><h2>Everything your home needs</h2></div>
+        <p>Professionals selected for skill, reliability and excellent customer care.</p>
+      </div>
+      <div class="service-grid" id="serviceGrid"></div>
+    </section>
+
+    <section class="page" id="booking">
+      <div class="booking-layout">
+        <aside class="booking-aside">
+          <span class="eyebrow">Simple booking</span>
+          <h2>Tell us what needs fixing.</h2>
+          <p>Share a few details and your trusted local expert will be ready at the right time.</p>
+          <ul><li><b>1</b><span>Choose a service</span></li><li><b>2</b><span>Pick date and time</span></li><li><b>3</b><span>Confirm your address</span></li></ul>
+        </aside>
+        <form class="form-card" id="bookingForm">
+          <h3>Book a service</h3>
+          <div class="form-grid">
+            <label>Full name<input id="bookingName" required maxlength="80" placeholder="Your name"></label>
+            <label>Phone number<input id="bookingPhone" required maxlength="20" placeholder="+91 98765 43210"></label>
+            <label>Service<select id="bookingService" required><option value="">Select service</option></select></label>
+            <label>Preferred date<input id="bookingDate" type="date" required></label>
+            <label>Time slot<select id="bookingTime" required><option value="">Select time</option><option>09:00 AM - 12:00 PM</option><option>12:00 PM - 03:00 PM</option><option>03:00 PM - 06:00 PM</option><option>06:00 PM - 09:00 PM</option></select></label>
+            <label>City or area<input id="bookingArea" required maxlength="120" placeholder="e.g. Sector 15, Noida"></label>
+            <label class="full">Full address<textarea id="bookingAddress" required maxlength="500" placeholder="House, street and landmark"></textarea></label>
+            <label class="full">Problem details<textarea id="bookingDescription" maxlength="1000" placeholder="Describe the issue"></textarea></label>
+            <div class="location-field full">
+              <div class="location-heading"><div><strong>Service location</strong><small>Use your exact location for faster service</small></div><button type="button" class="location-button" id="useLocation">⌖ Use my location</button></div>
+              <div class="map-preview" id="mapPreview"><span>Map location will appear here</span></div>
+              <input type="hidden" id="bookingLatitude"><input type="hidden" id="bookingLongitude">
+            </div>
+          </div>
+          <button class="button button-primary full-button" type="submit">Confirm booking <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="page" id="dashboard">
+      <div class="dashboard-shell">
+        <aside class="dashboard-sidebar">
+          <div class="profile-avatar" id="profileAvatar">U</div>
+          <div><strong id="profileName">User</strong><small id="profileEmail"></small></div>
+          <button class="sidebar-link" id="editProfile" type="button">Edit profile</button>
+          <button class="sidebar-link active" data-dashboard-view="bookings">My bookings</button>
+          <button class="sidebar-link" id="adminLink" data-dashboard-view="admin" hidden>Admin panel</button>
+          <button class="sidebar-link logout-link" id="dashboardLogout">Log out</button>
+        </aside>
+        <div class="dashboard-content">
+          <div id="userView">
+            <div class="dashboard-heading"><div><span class="eyebrow">Dashboard</span><h2>My bookings</h2></div><a class="button button-primary" href="#booking">New booking</a></div>
+            <div class="metric-grid" id="userMetrics">
+              <article><span>Total bookings</span><strong id="totalBookings">0</strong></article>
+              <article><span>Pending</span><strong id="pendingBookings">0</strong></article>
+              <article><span>Completed</span><strong id="completedBookings">0</strong></article>
+            </div>
+            <div class="booking-list" id="bookingList"></div>
+            <div class="completed-history" id="completedHistory" hidden>
+              <div class="completed-heading"><div><span class="eyebrow">Completed work</span><h3>Service history</h3></div><span id="completedCountBadge">0 services</span></div>
+              <div class="completed-list" id="completedList"></div>
+            </div>
+          </div>
+          <div id="adminView" hidden>
+            <div class="dashboard-heading">
+              <div><span class="eyebrow">Admin workspace</span><h2>Booking management</h2><p class="admin-intro">Track new requests, manage active services and review completed work.</p></div>
+              <span class="admin-live-status"><i></i> Live updates</span>
+            </div>
+            <div class="admin-metrics">
+              <button type="button" class="admin-metric-filter" data-admin-filter="ALL"><span>Total bookings</span><strong id="adminTotal">0</strong><small>All requests</small></button>
+              <button type="button" class="admin-metric-filter" data-admin-filter="PENDING"><span>Pending</span><strong id="adminPending">0</strong><small>Needs action</small></button>
+              <button type="button" class="admin-metric-filter" data-admin-filter="IN_PROGRESS"><span>In progress</span><strong id="adminInProgress">0</strong><small>Service underway</small></button>
+              <button type="button" class="admin-metric-filter" data-admin-filter="COMPLETION_REQUESTED"><span>Awaiting confirmation</span><strong id="adminAwaiting">0</strong><small>Customer marked work complete</small></button>
+              <button type="button" class="admin-metric-filter" data-admin-filter="COMPLETED"><span>Completed</span><strong id="adminCompleted">0</strong><small>Saved to service history</small></button>
+              <button type="button" class="admin-metric-filter" data-admin-filter="CANCELLED"><span>Cancelled</span><strong id="adminCancelled">0</strong><small>Closed requests</small></button>
+            </div>
+            <div class="admin-toolbar">
+              <label class="admin-search"><span>⌕</span><input id="adminSearch" type="search" placeholder="Search customer, ID or service"></label>
+              <select id="adminFilter" aria-label="Filter booking status"><option value="OPEN" selected>Open bookings</option><option value="ALL">All bookings</option><option value="PENDING">Pending</option><option value="IN_PROGRESS">In progress</option><option value="COMPLETION_REQUESTED">Awaiting confirmation</option><option value="COMPLETED">Completed</option><option value="CANCELLED">Cancelled</option></select>
+              <button type="button" class="admin-refresh" id="adminRefresh">↻ Refresh</button>
+            </div>
+            <div class="admin-booking-list" id="adminBookings"></div>
+            <section class="admin-completed-history" aria-labelledby="adminCompletedHeading">
+              <div class="completed-heading">
+                <div><span class="eyebrow">Saved booking history</span><h3 id="adminCompletedHeading">Completed services</h3></div>
+                <span id="adminCompletedCount">0 bookings</span>
+              </div>
+              <div class="completed-list" id="adminCompletedBookings"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="login">
+      <div class="auth-layout"><div class="auth-panel"><span class="brand-mark">SP</span><h2>Welcome back.</h2><p>Manage your bookings and home services in one place.</p></div>
+        <form class="auth-card" id="loginForm"><span class="eyebrow">Account login</span><h2>Sign in</h2><label>Email address<input id="loginEmail" type="email" maxlength="254" required placeholder="you@example.com"></label><label>Password<input id="loginPassword" type="password" required placeholder="Enter your password"></label><button class="button button-primary full-button" type="submit">Sign in <span>→</span></button><p>New to ServicePilot? <a href="#signup">Create account</a></p></form>
+      </div>
+    </section>
+
+    <section class="page" id="signup">
+      <div class="auth-layout"><div class="auth-panel"><span class="brand-mark">SP</span><h2>Make home care easy.</h2><p>Create an account to book, track and manage every service.</p></div>
+        <form class="auth-card" id="signupForm"><span class="eyebrow">Create account</span><h2>Join ServicePilot</h2><label>Full name<input id="signupName" required maxlength="80" placeholder="Your name"></label><label>Email address<input id="signupEmail" type="email" maxlength="254" required placeholder="you@example.com"></label><label>Password<input id="signupPassword" type="password" minlength="6" required placeholder="Minimum 6 characters"></label><label>Confirm password<input id="confirmPassword" type="password" minlength="6" required placeholder="Repeat password"></label><button class="button button-primary full-button" type="submit">Create account <span>→</span></button><p>Already have an account? <a href="#login">Sign in</a></p></form>
+      </div>
+    </section>
+
+    <section class="page" id="contact">
+      <div class="contact-layout"><div><span class="eyebrow">Get in touch</span><h2>How can we help?</h2><p>Our support team is ready to help with bookings, pricing and service questions.</p><div class="contact-details"><p><strong>Email</strong><span>support@servicepilot.ai</span></p><p><strong>Phone</strong><span>+91 98765 43210</span></p><p><strong>Hours</strong><span>Mon–Sat, 8 AM–8 PM</span></p></div></div>
+        <form class="form-card" id="contactForm"><div class="form-grid"><label>Full name<input id="contactName" required maxlength="80"></label><label>Email address<input id="contactEmail" type="email" required maxlength="254"></label><label class="full">Subject<input id="contactSubject" required maxlength="255"></label><label class="full">Message<textarea id="contactMessage" required maxlength="2000"></textarea></label></div><button class="button button-primary full-button" type="submit">Send message <span>→</span></button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">SP</span><span>ServicePilot <b>AI</b></span></a><p>Reliable home services, thoughtfully delivered.</p></div>
+    <div><strong>Services</strong><a href="#services">Electrical</a><a href="#services">Plumbing</a><a href="#services">Cleaning</a><a href="#services">AC repair</a></div>
+    <div><strong>Company</strong><a href="#home">About us</a><a href="#contact">Contact</a><a href="#dashboard">My bookings</a></div>
+    <div><strong>Support</strong><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:support@servicepilot.ai">support@servicepilot.ai</a><span>Mon–Sat, 8 AM–8 PM</span></div>
+  </footer>
+
+  <aside class="chatbot" id="chatbot">
+    <button class="chat-toggle" id="chatToggle" aria-label="Open AI assistant"><span>AI</span></button>
+    <div class="chat-window" id="chatWindow">
+      <header><div><strong>ServicePilot AI</strong><small><i></i> Online</small></div><button id="chatClose" aria-label="Close">×</button></header>
+      <div class="chat-messages" id="chatMessages"><div class="bot-message">Hi! Tell me what problem you are facing and I’ll recommend the right service.</div></div>
+      <form id="chatForm"><input id="chatInput" placeholder="Type your question..." autocomplete="off"><button type="submit">→</button></form>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
